@@ -1,6 +1,7 @@
 {
-  "name": "WORD5",
-  "short_name": "WORD5",
+  "name": "JUMBLE",
+  "short_name": "JUMBLE",
+  "description": "A daily 5x5 word-finding game",
   "start_url": ".",
   "display": "standalone",
   "background_color": "#121213",
